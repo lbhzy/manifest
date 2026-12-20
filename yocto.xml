@@ -17,5 +17,6 @@
 
   <project name="meta-mochi"
            path="meta-mochi"
+           revision="main"
            remote="github"/>
 </manifest>
