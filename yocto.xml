@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="oe" fetch="https://git.openembedded.org"/>
+  <remote name="github" fetch="https://github.com/lbhzy"/>
+
+  <project name="bitbake"
+           path="oe-core/bitbake"
+           revision="2.18"
+           clone-depth="1"
+           remote="oe"/>
+
+  <project name="openembedded-core"
+           path="oe-core"
+           revision="wrynose"
+           clone-depth="1"
+           remote="oe"/>
+
+  <project name="meta-mochi"
+           path="meta-mochi"
+           remote="github"/>
+</manifest>
