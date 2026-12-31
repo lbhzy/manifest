@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="oe" fetch="https://github.com/openembedded"/>
-  <remote name="github" fetch="https://github.com/lbhzy"/>
+  <remote name="lbhzy" fetch="https://github.com/lbhzy"/>
 
   <project name="bitbake"
            path="oe-core/bitbake"
@@ -18,7 +18,7 @@
   <project name="meta-mochi"
            path="meta-mochi"
            revision="main"
-           remote="github">
+           remote="lbhzy">
     <linkfile src="setup-environment" dest="setup-environment"/>
   </project>
 </manifest>
