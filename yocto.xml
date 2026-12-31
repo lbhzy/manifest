@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="oe" fetch="https://git.openembedded.org"/>
+  <remote name="oe" fetch="https://github.com/openembedded"/>
   <remote name="github" fetch="https://github.com/lbhzy"/>
 
   <project name="bitbake"
