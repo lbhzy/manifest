@@ -18,5 +18,7 @@
   <project name="meta-mochi"
            path="meta-mochi"
            revision="main"
-           remote="github"/>
+           remote="github">
+    <linkfile src="setup-environment" dest="setup-environment"/>
+  </project>
 </manifest>
